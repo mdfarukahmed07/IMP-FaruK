@@ -3,17 +3,21 @@
 Md Faruk Ahmed ka GitHub repo — Instagram video project ke liye, easy to use setup.
 
 ## Is repo me kya hai?
-- `video-tools.md` — ffmpeg-skill ka link aur video banane wale ffmpeg commands
-- `scripts/merge-reels.sh` — kai video clips ko ek reel me jodne ki script
-- `scripts/add-narration.sh` — video ke upar Hindi narration lagane ki script
-- `scripts/make-vertical.sh` — video ko vertical 9:16 (Instagram Reels) me badalne ki script
+- `video-tools.md` — ffmpeg-skill, LosslessCut aur Editly ka link aur video banane wale ffmpeg commands
+- `HOW-TO-USE.md` — simple Hinglish me step-by-step guide
 - `instagram-video-plan.md` — fresh Instagram page ke liye plan ka template (theme / story / style abhi decide karna baki hai)
+- `stories/story-template.md` — nayi story likhne ka template
+- `scripts/` — video banane ki saari scripts
 
-## Kaise use karein?
-1. Video clips banao (Muse se)
-2. Upar wali scripts me apni file ka naam daalo
-3. Script chalao, final reel ban jayegi
+## Scripts
+- `merge-reels.sh` — kai video clips ko ek reel me jodo
+- `add-narration.sh` — video ke upar Hindi narration lagao
+- `make-vertical.sh` — video ko vertical 9:16 me badlo
+- `make-vertical-blur.sh` — landscape video ko blurred background ke saath vertical banao (Pratap / Jungle reels me use hua)
+- `add-ambient-wind.sh` — narration ke neeche halki wind awaaz milao (Musa / Jungle ambient version me use hua)
+- `add-captions.sh` — video me neeche chhoti captions jalao (caption nahi chahiye to mat chalao)
 
 ## Video Tools
 - ffmpeg-skill: https://github.com/kajisho5/ffmpeg-skill
-  Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- LosslessCut: https://github.com/mifi/lossless-cut
+- Editly: https://github.com/mifi/editly
