@@ -4,6 +4,7 @@ Md Faruk Ahmed ka GitHub repo — Instagram video project ke liye, easy to use s
 
 ## Is repo me kya hai?
 - `video-tools.md` — ffmpeg-skill, LosslessCut aur Editly ka link aur video banane wale ffmpeg commands
+- `open-source-tools.md` — aur bhi free open-source audio / video tools, captions aur Reels tools ke link
 - `HOW-TO-USE.md` — simple Hinglish me step-by-step guide
 - `instagram-video-plan.md` — fresh Instagram page ke liye plan ka template (theme / story / style abhi decide karna baki hai)
 - `stories/story-template.md` — nayi story likhne ka template
@@ -21,3 +22,5 @@ Md Faruk Ahmed ka GitHub repo — Instagram video project ke liye, easy to use s
 - ffmpeg-skill: https://github.com/kajisho5/ffmpeg-skill
 - LosslessCut: https://github.com/mifi/lossless-cut
 - Editly: https://github.com/mifi/editly
+- Audacity (audio): https://github.com/audacity/audacity
+- agent-caption (Hinglish captions): https://github.com/ahkamboh/agent-caption
