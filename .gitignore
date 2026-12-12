@@ -1,0 +1,11 @@
+# Video / audio files bade hote hain, repo me mat daalo
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.mkv
+*.avi
+
+# Temporary files
+*.tmp
+*.log
