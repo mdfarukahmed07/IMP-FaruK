@@ -1,6 +1,6 @@
 # Open Source Tools — Audio / Video ke liye
 
-Ye sab tools GitHub pe free aur open-source hain. Fork nahi ho paya kyunki GitHub App ko fork ki permission nahi milti, isliye yahan unke link aur kaam save kiye hain.
+Ye sab tools GitHub pe free aur open-source hain. Fork nahi ho paya kyunki GitHub App ko fork ki permission nahi milti, isliye yahan unke link aur kaam save kiye hain. Alag-alag files tools/ folder me bhi hain.
 
 ## Video Editing
 - **ffmpeg-skill** — https://github.com/kajisho5/ffmpeg-skill
@@ -40,21 +40,24 @@ Ye sab tools GitHub pe free aur open-source hain. Fork nahi ho paya kyunki GitHu
 - **OpenVideoAI** — https://github.com/nadeali0/OpenVideoAI
   Open-source AI Video Generator, Text/Image to Video with Free Cloud APIs.
 
-## Higgsfield Clone — Saaf baat
-Aapne sahi kaha, Higgsfield ka clone GitHub pe hai, lekin ye samajhna zaroori hai:
-- **higgsfield_clone** — https://github.com/sarthakdev14/higgsfield_clone
-  AI-powered generative media platform for image, video aur face swapping. Sirf 2 stars, chhota project hai.
-- **Open-Generative-AI** — https://github.com/p75w4xt8mt-bit/Open-Generative-AI
-  Open-source alternative to Higgsfield AI — free AI image aur video generation studio.
-- **Higgsy** — https://github.com/Divyanshpnchal/Higgsy
-  Higgsfield AI Clone, text prompt se cinematic videos, images aur audio banane wala web platform.
-- **payswapdotorg/higgsfield** — https://github.com/payswapdotorg/higgsfield
-  Clean-room clone of higgsfield.ai — AI creative studio: image/video/audio generation.
+## Lambi Video ko Shorts / Reels me badalna
+- **openshorts** — https://github.com/mutonby/openshorts
+  Open source AI clip generator: lambi video ko viral 9:16 shorts me badlo, AI moment detection, face tracking, subtitles aur dubbing. Self-host free with Docker. 10,000+ stars.
+- **AI-Youtube-Shorts-Generator** — https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator
+  Opus Clip / Vidyo.ai / Klap / SubMagic ka open-source alternative. Lambi video ko viral 9:16 shorts me badlo. Free, no watermark. 6,700+ stars.
+- **Awesome-AI-Websites-2026** — https://github.com/rocnubie/Awesome-AI-Websites-2026
+  Best free AI websites ki list — AI video, image, music, voice aur bahut kuch.
 
-**Warning:** Ye clone sirf website / app ka copy hote hain, asli Higgsfield jaisa free video generation nahi dete. Inko chalane ke liye aam taur pe API key, paid AI model, ya apna GPU / server chahiye hota hai. Isliye main inko aapke reels ke liye seedha use nahi kar sakta — main jo video banata hoon, wo Muse ke apne video tool se banta hai.
+## Higgsfield Clone — Saaf baat
+- **higgsfield_clone** — https://github.com/sarthakdev14/higgsfield_clone
+- **Open-Generative-AI** — https://github.com/p75w4xt8mt-bit/Open-Generative-AI
+- **Higgsy** — https://github.com/Divyanshpnchal/Higgsy
+- **payswapdotorg/higgsfield** — https://github.com/payswapdotorg/higgsfield
+
+Ye clone sirf website / app ka copy hote hain, asli Higgsfield jaisa free video generation nahi dete. Chalane ke liye API key, paid AI model ya GPU / server chahiye hota hai.
 
 ## HuggingFace
-HuggingFace ek jagah hai jahan bahut saare free AI models milte hain — voice, text, image, video ke liye. Upar wala VoiceStudio bhi HuggingFace models use karta hai. HuggingFace ka koi ek clone nahi hota, uspe hazaron alag-alag models hote hain.
+HuggingFace ek jagah hai jahan bahut saare free AI models milte hain — voice, text, image, video ke liye. VoiceStudio bhi HuggingFace models use karta hai.
 
 ## Aapke kaam ke liye best combo
 1. Video jodna / vertical banana — ffmpeg scripts (scripts/ folder me hain)
@@ -62,3 +65,4 @@ HuggingFace ek jagah hai jahan bahut saare free AI models milte hain — voice, 
 3. Captions lagana — agent-caption (Hinglish-first) ya ai-video-captions
 4. Jaldi cut karna — LosslessCut
 5. Free AI Shorts try karna — Agnes Video Generator ya Purffle Shorts
+6. Lambi video se Shorts banana — openshorts ya AI-Youtube-Shorts-Generator
