@@ -1,4 +1,4 @@
-# IMP-FaruK
+# MD Faruk Ahmed
 
 Md Faruk Ahmed ka GitHub repo — Instagram video project ke liye, easy to use setup.
 
