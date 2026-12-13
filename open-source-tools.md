@@ -29,6 +29,8 @@ Ye sab tools GitHub pe free aur open-source hain. Fork nahi ho paya kyunki GitHu
   Free audio editor, narration ko saaf karna, noise hatana, volume theek karna. 19,000+ stars.
 - **VoiceStudio** — https://github.com/debpalash/VoiceStudio
   Open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription in 646 languages. 126,000+ stars. HuggingFace models use karta hai.
+- **OmniVoice** — https://github.com/k2-fsa/OmniVoice
+  17,400+ stars. State-of-the-art massively multilingual zero-shot TTS, 600+ languages, voice cloning aur voice design, 40x faster than real-time. HuggingFace Space se bina install kiye try kar sakte ho. Sirf apni / permission wali awaaz clone karo.
 
 ## AI Video Generator — Free / Open Source
 - **Agnes Video Generator** — https://github.com/lcy362/agnes-video-generator
@@ -48,6 +50,11 @@ Ye sab tools GitHub pe free aur open-source hain. Fork nahi ho paya kyunki GitHu
 - **Awesome-AI-Websites-2026** — https://github.com/rocnubie/Awesome-AI-Websites-2026
   Best free AI websites ki list — AI video, image, music, voice aur bahut kuch.
 
+## No Limit / Free Video Tools
+- **free-ai-video-generator** — https://github.com/keithwilliammm-sys/free-ai-video-generator — No watermarks, no rate limits, no paid tiers
+- **YumCut** — https://github.com/IgorShadurin/app.yumcut.com — Free, prompt se vertical Reels / Shorts
+- Details: tools/no-limit-free-video.md me hain
+
 ## Higgsfield Clone — Saaf baat
 - **higgsfield_clone** — https://github.com/sarthakdev14/higgsfield_clone
 - **Open-Generative-AI** — https://github.com/p75w4xt8mt-bit/Open-Generative-AI
@@ -57,12 +64,13 @@ Ye sab tools GitHub pe free aur open-source hain. Fork nahi ho paya kyunki GitHu
 Ye clone sirf website / app ka copy hote hain, asli Higgsfield jaisa free video generation nahi dete. Chalane ke liye API key, paid AI model ya GPU / server chahiye hota hai.
 
 ## HuggingFace
-HuggingFace ek jagah hai jahan bahut saare free AI models milte hain — voice, text, image, video ke liye. VoiceStudio bhi HuggingFace models use karta hai.
+HuggingFace ek jagah hai jahan bahut saare free AI models milte hain — voice, text, image, video ke liye. VoiceStudio aur OmniVoice dono HuggingFace models use karte hain.
 
 ## Aapke kaam ke liye best combo
 1. Video jodna / vertical banana — ffmpeg scripts (scripts/ folder me hain)
 2. Narration saaf karna — Audacity
-3. Captions lagana — agent-caption (Hinglish-first) ya ai-video-captions
-4. Jaldi cut karna — LosslessCut
-5. Free AI Shorts try karna — Agnes Video Generator ya Purffle Shorts
-6. Lambi video se Shorts banana — openshorts ya AI-Youtube-Shorts-Generator
+3. Narration ki awaaz badalna / clone karna — OmniVoice ya VoiceStudio (sirf apni awaaz)
+4. Captions lagana — agent-caption (Hinglish-first) ya ai-video-captions
+5. Jaldi cut karna — LosslessCut
+6. Free AI Shorts try karna — Agnes Video Generator ya Purffle Shorts
+7. Lambi video se Shorts banana — openshorts ya AI-Youtube-Shorts-Generator
